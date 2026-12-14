@@ -1,2 +1,2 @@
-cmake -B build -A win32
+cmake -B build -A x64
 PAUSE
